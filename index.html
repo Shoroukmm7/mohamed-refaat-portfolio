@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Refaat | Civil & BIM Engineer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bg"></canvas>
+
+    <main>
+        <section id="hero">
+            <div class="glass-card">
+                <p class="intro">Civil Engineer</p>
+                <h1>Mohamed Refaat</h1>
+                <p class="subtitle">Specializing in Structural Modeling & BIM Solutions (Revit)</p>
+                
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank" class="btn">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="cv.pdf" download class="btn btn-outline">
+                        <i class="fas fa-file-download"></i> Download CV
+                    </a>
+                </div>
+                
+                <div class="badge">Revit Certified</div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="section-title">
+                <h2>Technical Expertise</h2>
+            </div>
+            <div class="grid-container">
+                <div class="card">
+                    <h3>Structural BIM</h3>
+                    <p>Precise 3D structural modeling & detailing using Autodesk Revit.</p>
+                </div>
+                <div class="card">
+                    <h3>Clash Detection</h3>
+                    <p>Coordination between MEP, Architectural, and Structural models.</p>
+                </div>
+                <div class="card">
+                    <h3>Quantity Takeoff</h3>
+                    <p>Accurate material scheduling and cost estimation from BIM data.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <div class="section-title">
+                <h2>Featured Revit Projects</h2>
+            </div>
+            <div class="project-gallery">
+                <div class="project-item">
+                    <img src="project1.jpg" alt="Structural Model 1">
+                    <div class="project-overlay">
+                        <h3>High-Rise Residential</h3>
+                        <p>Full Structural Revit Model</p>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <img src="project2.jpg" alt="Industrial Facility">
+                    <div class="project-overlay">
+                        <h3>Industrial Warehouse</h3>
+                        <p>BIM Coordination & Steel Detailing</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 Mohamed Refaat | Built with Three.js</p>
+        </footer>
+    </main>
+
+    <script type="importmap">
+        {
+          "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+          }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
